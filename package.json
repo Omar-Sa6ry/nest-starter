@@ -69,7 +69,7 @@
     "clean": "node -e \"const fs=require('fs');for(const p of ['dist','coverage','tsconfig.build.tsbuildinfo'])fs.rmSync(p,{recursive:true,force:true})\""
   },
   "dependencies": {
-    "@apollo/server": "^5.5.2",
+    "@apollo/server": "^5.5.4",
     "@as-integrations/express5": "^1.1.2",
     "@aws-sdk/client-s3": "^3.1169.0",
     "@aws-sdk/s3-request-presigner": "^3.1169.0",
@@ -100,7 +100,7 @@
     "class-transformer": "^0.5.1",
     "class-validator": "^0.15.1",
     "graphql": "^17.1.0",
-    "graphql-upload-minimal": "^1.6.4",
+    "graphql-upload-minimal": "^1.6.5",
     "nestjs-i18n": "^10.8.5",
     "passport": "^0.7.0",
     "passport-google-oauth20": "^2.0.0",
